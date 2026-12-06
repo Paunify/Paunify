@@ -2,8 +2,6 @@
   <img src="./paunify-wordmark.svg" alt="Paunify" width="420">
 </div>
 
-# PAUNIFY
-
 **Connected systems. Thoughtfully designed.**
 
 Paunify is a technology company building an interconnected ecosystem of digital products, platforms, services and infrastructure. We look beyond any one product or category to the relationships between systems: how they can work together, how their complexity can be made more understandable, and how technology can create more coherent experiences for the people and organisations who rely on it.
